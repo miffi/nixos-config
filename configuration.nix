@@ -150,6 +150,7 @@
     catppuccin-cursors.mochaDark
 
     neovim
+    zed-editor
     just
     git
     jujutsu
