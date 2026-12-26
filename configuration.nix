@@ -176,7 +176,7 @@
     cmus
     zathura
     qbittorrent
-    mpv
+    (mpv.override { scripts = [ mpvScripts.mpris ]; })
     newsboat
 
     uv
