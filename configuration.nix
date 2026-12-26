@@ -184,6 +184,7 @@
 
     discord
     claude-code
+    osu-lazer-bin
   ];
 
   programs.firefox.enable = true;
