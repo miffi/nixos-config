@@ -131,7 +131,7 @@
     group = "max";
     isNormalUser = true;
     uid = 1000;
-    extraGroups = [ "wheel" "networkmanager" ];
+    extraGroups = [ "input" "wheel" "networkmanager" ];
     shell = pkgs.fish;
   };
 
