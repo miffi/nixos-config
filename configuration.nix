@@ -148,6 +148,7 @@
     noctalia
     brightnessctl
     catppuccin-cursors.mochaDark
+    wl-clipboard
 
     neovim
     zed-editor
